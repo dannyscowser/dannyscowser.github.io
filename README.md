@@ -1,4 +1,4 @@
-# Danny Cowser academic website
+# My personal academic website
 
 Source for [dannyscowser.github.io](https://dannyscowser.github.io/).
 
