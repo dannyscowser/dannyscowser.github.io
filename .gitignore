@@ -1,0 +1,8 @@
+# Original source materials. Published copies live under site/.
+/*.pdf
+/*.jpeg
+
+.DS_Store
+.env*
+*.pem
+*.log
